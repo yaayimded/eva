@@ -1,0 +1,16 @@
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\bin\Debug\net8.0-windows\DocuStatView.exe
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\bin\Debug\net8.0-windows\DocuStatView.deps.json
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\bin\Debug\net8.0-windows\DocuStatView.runtimeconfig.json
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\bin\Debug\net8.0-windows\DocuStatView.dll
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\bin\Debug\net8.0-windows\DocuStatView.pdb
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\obj\Debug\net8.0-windows\DocuStatView.Form1.resources
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\obj\Debug\net8.0-windows\DocuStatView.csproj.GenerateResource.cache
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\obj\Debug\net8.0-windows\DocuStatView.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\obj\Debug\net8.0-windows\DocuStatView.AssemblyInfoInputs.cache
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\obj\Debug\net8.0-windows\DocuStatView.AssemblyInfo.cs
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\obj\Debug\net8.0-windows\DocuStatView.csproj.CoreCompileInputs.cache
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\obj\Debug\net8.0-windows\DocuStatView.dll
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\obj\Debug\net8.0-windows\refint\DocuStatView.dll
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\obj\Debug\net8.0-windows\DocuStatView.pdb
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\obj\Debug\net8.0-windows\DocuStatView.genruntimeconfig.cache
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\DocuStatView\obj\Debug\net8.0-windows\ref\DocuStatView.dll

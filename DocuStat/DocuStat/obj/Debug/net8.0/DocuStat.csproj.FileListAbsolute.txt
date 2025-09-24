@@ -1,0 +1,6 @@
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\obj\Debug\net8.0\DocuStatView.Form1.resources
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\obj\Debug\net8.0\DocuStat.csproj.GenerateResource.cache
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\obj\Debug\net8.0\DocuStat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\obj\Debug\net8.0\DocuStat.AssemblyInfoInputs.cache
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\obj\Debug\net8.0\DocuStat.AssemblyInfo.cs
+C:\Users\kqd09g\Desktop\gyak03\DocuStat\DocuStat\obj\Debug\net8.0\DocuStat.csproj.CoreCompileInputs.cache
